@@ -1,12 +1,11 @@
 # CDC ERP Agent
 
-**Exclusively for IIT Kharagpur CDC.**
+Android app for IIT Kharagpur CDC.
 
 > Apply to companies without logging in to ERP over and over again, and keep up with every CDC notice effortlessly.
 
 - **Website & Direct Download:** https://cdc-erp-agent.pages.dev
 - **APK Download:** [releases/cdc-erp-agent.apk](releases/cdc-erp-agent.apk) (Android 8.0+)
-- **Made by Vaibhav**
 
 ---
 
@@ -48,4 +47,4 @@ Prefer not to use an App Password? Leave it blank and tap **Use manual OTP inste
 
 ---
 
-Made by **Vaibhav**.
+Made by **Lord Giraffo**.
